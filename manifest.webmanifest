@@ -2,8 +2,11 @@
   "name": "RaketDrive",
   "short_name": "RaketDrive",
   "description": "Offline-first songwriting studio for musicians",
+  "id": "/song-writer/",
   "start_url": "/song-writer/",
+  "scope": "/song-writer/",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#020617",
   "theme_color": "#020617",
   "icons": [
